@@ -209,12 +209,12 @@ public User? User { get; set; }
 | `DataSource`                 | `string`             | `""`                                              | SQL Server: Replaces `ServerAddress`. SQLite: **File path** |
 | `ServerPort`                 | `int`                | `0`                                               | `0` means the default port. Allowed range: 0 to 65535       |
 | `IntegratedSecurity`         | `bool`               | `true`                                            | Windows Authentication                                      |
-| `Username` / `Password`      | `string`             | ``"` | Required when `IntegratedSecurity = false' |                                                             |
-| `TrustServerCertificate`     | ``bool'' | ``true''  |                                                   |                                                             |
-| ``Encryption'' | ``bool''    | ``true''             |                                                   |                                                             |
-| `PersistSecurityInfo`        | ``bool'' | ``false'' |                                                   |                                                             |
-| Pooling ``bool'' | ``false'' |                      |                                                   |                                                             |
-| `MultipleActiveResultSets`   | ``bool'' | ``false'' |                                                   |                                                             |
+| `Username` / `Password`      | `string`             | `"` | Required when `IntegratedSecurity = false` |                                                             |
+| `TrustServerCertificate`     | ``bool` | ``true``  |                                                   |                                                             |
+| ``Encryption`` | ``bool``    | ``true``             |                                                   |                                                             |
+| `PersistSecurityInfo`        | ``bool`` | ``false`` |                                                   |                                                             |
+| Pooling ``bool`` | ``false`` |                      |                                                   |                                                             |
+| `MultipleActiveResultSets`   | ``bool`` | ``false`` |                                                   |                                                             |
 
 ### 5.2 SQL Server with Windows Authentication
 
